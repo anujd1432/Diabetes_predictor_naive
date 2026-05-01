@@ -15,7 +15,7 @@ st.set_page_config(
 # ── Load model ─────────────────────────────────────────────────────────────────
 @st.cache_resource
 def load_model():
-    return joblib.load("C:/Users/amand/Downloads/diabites.pkl")
+    return joblib.load("diabites.pkl")
 
 model = load_model()
 
